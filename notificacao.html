@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Notificação DAE</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    
+    <header>
+        <div class="titulo">
+            <h1>Notificação</h1>
+            <p>Seção de Ligação</p>
+            <span>14 3235-6120 - Telefone / WhatsApp</span>
+        </div>
+        <div class="logo">
+            <img src="logo.png" alt="DAE" width="80">
+        </div>
+    </header>
+    <br>
+    <main>
+        <p class="intro">
+            De acordo com o Regulamento do Departamento de Água e Esgoto de Bauru, fica notificado o proprietário deste a executar o(s) seguinte(s) serviço(s).
+        </p>
+
+        <form>
+            <div class="checklist">
+                <label><input type="checkbox"> Providenciar visor, grade tipo porta.</label>
+                <label><input type="checkbox"> Instalar cavalete conforme padrão no site do DAE.</label>
+                <label><input type="checkbox"> Providenciar, reparos no cavalete:</label>
+                <input type="text" class="campo grande" placeholder="reparos...">
+                <label><input type="checkbox"> Deixar o rabicho do cavalete visível até eixo do passeio, meio da lateral da caixa de inspeção.</label>
+                <label><input type="checkbox"> Levar rabicho do cavalete pelo eixo do passeio até próximo o registro do ramal do DAE.</label>
+                <label><input type="checkbox"> Abrir caixa de inspeção para vistoria.</label>
+                <label><input type="checkbox"> Executar nova caixa de inspeção conforme padrão no site do DAE.</label>
+                <label><input type="checkbox"> Rabicho de esgoto visível, até o alinhamento da guia/sarjeta.</label>
+                <label><input type="checkbox"> Instalar válvula de retenção para evitar possivel retorno de esgoto no imóvel.</label>
+                <label><input type="checkbox"> Providenciar reparos na caixa de inspeção:</label>
+                <input type="text" class="campo grande" placeholder="reparos...">
+            </div>
+
+            <div class="checklist">
+                <label><input type="checkbox"> Pesquisa de ramal de <input type="text" class="auto-input">, olhando da rua para o lote do lado <input type="text" class="auto-input">. <b>Sendo 2 metros de comprimento, 0,40cm de largura, com 1 metro a 1,5 metro de profundidade.</b></label>
+                <label><input type="checkbox"> Identificar imóvel com o número predial fornecido pela prefeitura/SEPLAN.</label>
+                <label><input type="checkbox"> Imóvel fechado. Estivemos no local as <input type="text" class="auto-input">h. Favor agendar nova vistoria.</label>
+                <label><input type="checkbox"> É proibido servir e usar água de outro lote de sua instalação, nos termos do artigo 24 do decreto nº 1.865 de 21 de dezembro de 1972. Desta forma, o consumidor que fornecer e receber água de outro lote estará sujeito a multa previsto no artigo mencionado.</label>
+                <label><input type="checkbox"> Adquirir novo hidrômetro tipo <input type="text" class="auto-input"> e apresentar a nota fiscal no DAE.</label>
+            </div>
+            <br><br>
+            <div class="data">
+                <p>
+                    Bauru, <input type="text" class="auto-input"> de <input type="text" class="auto-input"> de <input type="text" class="auto-input">
+                </p>
+            </div>
+
+            <div class="prazo">
+                <p> O problema deverá ser solucionado no prazo de <input type="text" class="auto-input"> dias, caso contrário serão tomadas as providências cabíveis. </p>
+            </div>
+        </form>
+    </main>
+    
+    <br><br>
+
+    <footer>
+        <div>
+            <div class="linha-assinatura">
+                <input type="text">
+            </div>
+            <p>Fiscal</p>
+        </div>
+
+        <div>
+            <div class="linha-assinatura">
+                <input type="text">
+            </div>
+            <p>Proprietário / Morador</p>
+        </div>
+    </footer>
+
+    <div class="processo">
+        <label>Processo: </label>
+        <input type="text">
+    </div>
+    <div>
+        <button type="submit">Enviar</button>
+        <button type="button" onclick="window.print()">Imprimir</button>        
+    </div>
+
+
+</div>
+
+<!-- JS para auto-resize -->
+<script>
+const inputs = document.querySelectorAll(".auto-input");
+
+inputs.forEach(input => {
+    function ajustar() {
+        input.style.width = (input.value.length + 1) + "ch";
+    }
+
+    input.addEventListener("input", ajustar);
+    ajustar();
+});
+</script>
+
+</body>
+</html>

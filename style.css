@@ -1,0 +1,124 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f4f4;
+}
+
+.container {
+    width: 800px;
+    margin: auto;
+    background: white;
+    padding: 20px;
+    border: 1px solid #ccc;
+}
+
+/* HEADER */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.titulo h1 {
+    margin: 0;
+    font-size: 28px;
+}
+
+.titulo p {
+    margin: 0;
+    font-weight: bold;
+}
+
+.logo img {
+    max-width: 80px;
+}
+
+/* TEXTO */
+.intro {
+    margin: 15px 0;
+    font-size: 14px;
+}
+
+/* CHECKLIST */
+.checklist {
+    margin-bottom: 15px;
+}
+
+.checklist label {
+    display: block;
+    font-size: 14px;
+    margin-bottom: 5px;
+}
+
+/* CAMPOS GRANDES */
+.campo {
+    border: none;
+    border-bottom: 1px solid black;
+    width: 100%;
+    outline: none;
+    margin-top: 10px;
+}
+
+.campo.grande {
+    height: 30px;
+}
+
+/* INPUT DINÂMICO */
+.auto-input {
+    border: none;
+    border-bottom: 1px solid black;
+    outline: none;
+
+    width: 1ch;
+    min-width: 20px;
+    max-width: 300px;
+
+    font: inherit;
+    padding: 2px;
+    text-align: center;
+}
+
+.auto-input:focus {
+    border-bottom: 2px solid #2c5aa0;
+}
+
+/* DATA E PRAZO */
+.data {
+    margin-top: 20px;
+    text-align: center;
+}
+
+.prazo {
+    margin-top: 15px;
+    font-size: 13px;
+    text-align: center;
+}
+
+.data input,
+.prazo input {
+    display: inline-block;
+}
+
+/* FOOTER */
+footer {
+    margin-top: 40px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.linha-assinatura {
+    width: 250px;
+    border-bottom: 1px solid black;
+    margin-bottom: 5px;
+}
+
+.linha-assinatura input {
+    width: 100%;
+    border: none;
+    outline: none;
+}
+
+/* PROCESSO */
+.processo {
+    text-align: center;
+    margin-top: 20px;
+}
